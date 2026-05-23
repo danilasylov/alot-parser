@@ -1,0 +1,17 @@
+# Sensitive session data — никогда не коммитить
+cookies.json
+session.json
+session_profile/
+
+# Runtime state
+last_id.json
+seen_ids.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# macOS
+.DS_Store
